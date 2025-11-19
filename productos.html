@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+    <title>Productos</title>
+</head>
+<body>
+
+<header>
+    <h1>Catálogo de Productos</h1>
+</header>
+
+<nav>
+    <a href="index.html"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <i class="fa-solid fa-house"></i>
+    <a href="Nosotros.html">Nosotros</a>
+    <a href="productos.html">Productos</a>
+</nav>
+
+<section>
+    <h2>Productos disponibles</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="IMAGENES/ACITE.jpeg">
+            <h3>Aceite</h3>
+            <p>$8.50</p>
+            <button onclick="agregarCarrito('Leche Entera', 2.50)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/arroz.jpeg">
+            <h3>Arroz</h3>
+            <p>$3.50</p>
+            <button onclick="agregarCarrito('Pan Fresco', 1.20)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/mayonesa.jpeg">
+            <h3>Mayonesa</h3>
+            <p>$3.00</p>
+            <button onclick="agregarCarrito('Huevos Docena', 3.00)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/tallarines.jpeg">
+            <h3>Tallarin</h3>
+            <p>$3.00</p>
+            <button onclick="agregarCarrito('Huevos Docena', 3.00)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/TOMATE.jpeg">
+            <h3>Tomates</h3>
+            <p>$3.00</p>
+            <button onclick="agregarCarrito('Huevos Docena', 3.00)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/CEBOLLAS.jpeg">
+            <h3>Cebollas</h3>
+            <p>$3.00</p>
+            <button onclick="agregarCarrito('Huevos Docena', 3.00)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/camotes.jpeg">
+            <h3>Camotes</h3>
+            <p>$4.00</p>
+            <button onclick="agregarCarrito('Huevos Docena', 3.00)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/papa.jpeg">
+            <h3>papa</h3>
+            <p>$2.50</p>
+            <button onclick="agregarCarrito('Huevos Docena', 3.00)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/zanahpooria.jpeg">
+            <h3>Zanahoria</h3>
+            <p>$1.50</p>
+            <button onclick="agregarCarrito('Huevos Docena', 3.00)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="IMAGENES/zapallo.jpeg">
+            <h3>Zapallo</h3>
+            <p>$1.00</p>
+            <button onclick="agregarCarrito('Huevos Docena', 3.00)">Agregar al carrito</button>
+        </div>
+    </div>
+</section>
+
+<section id="carrito-section">
+    <h2>Carrito</h2>
+    <ul id="carrito-lista"></ul>
+    <h3>Total: $<span id="total">0.00</span></h3>
+    <button onclick="finalizarCompra()">Finalizar Compra</button>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <p><strong>Teléfono:</strong>964-936-910</p>
+        <p><strong>Correo:</strong>NegoviosAnita@gmail.com</p>
+        <p><strong>Redes Sociales:</strong> 
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">WhatsApp</a>
+        </p>
+        <p>© 2025 Negocios Anita</p>
+    </div>
+</footer>
+
+</body>
+</html>
